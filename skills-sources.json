@@ -31,6 +31,70 @@
       "skills": [
         "formal-doc-revision"
       ]
+    },
+    {
+      "repository": "https://github.com/Galaxy-Dawn/claude-scholar",
+      "branch": "codex",
+      "commit": "8b34bea01d1219f3987e58c5d9660d2e960d550d",
+      "submodule": ".vendor/claude-scholar",
+      "skills": [
+        "agent-identifier",
+        "architecture-design",
+        "bug-detective",
+        "citation-verification",
+        "code-review-excellence",
+        "codex-hook-emulation",
+        "daily-coding",
+        "daily-paper-generator",
+        "defuddle",
+        "doc-coauthoring",
+        "expression-skill",
+        "frontend-design",
+        "git-commit",
+        "git-push",
+        "git-workflow",
+        "granola-meeting-ingest",
+        "kaggle-learner",
+        "latex-conference-template-organizer",
+        "ml-paper-writing",
+        "nature-data",
+        "nature-polishing",
+        "nature-response",
+        "nature-writing",
+        "obsidian-kb-artifacts",
+        "obsidian-literature-workflow",
+        "obsidian-project-kb-core",
+        "obsidian-source-ingestion",
+        "paper-self-review",
+        "planning-with-files",
+        "post-acceptance",
+        "publication-chart-skill",
+        "research-ideation",
+        "results-analysis",
+        "results-report",
+        "review-response",
+        "session-wrap-up",
+        "skill-development",
+        "skill-improver",
+        "skill-quality-reviewer",
+        "ui-ux-pro-max",
+        "uv-package-manager",
+        "verification-loop",
+        "web-design-reviewer",
+        "webapp-testing",
+        "writing-anti-ai",
+        "zotero-obsidian-bridge"
+      ]
+    },
+    {
+      "repository": "https://github.com/Imbad0202/academic-research-skills-codex",
+      "upstream_repository": "https://github.com/Imbad0202/academic-research-skills",
+      "version": "3.24.5+codex.1",
+      "commit": "d300ddcccb3d0de6ea76c27b41b1c3da775e3d4b",
+      "submodule": ".vendor/academic-research-skills-codex",
+      "skills": [
+        "academic-research-suite"
+      ]
     }
   ],
   "unavailable": []
