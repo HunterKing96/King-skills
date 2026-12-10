@@ -12,8 +12,7 @@
   `drawio-reconstruction`、`figure-designer`、`idea-evaluator`、`intro-drafter`、
   `paper-polish`、`paper-writer`、`pre-submission-reviewer`、`rebuttal-guidance`、
   `tech-paper-template`、`vibe-research-workflow`。
-- Acyeee/gpt-writing：现有平台代理认证下返回 `Repository not found`，无法验证
-  SKILL.md，未安装、未替换。可能是地址不存在、已更名或私有仓库无访问权限。
+- `formal-doc-revision` 来自 [Acyeee/gpt-writing-guide](https://github.com/Acyeee/gpt-writing-guide)，按 CC BY 4.0 保留出处和许可证。适用于正式中文文稿、开题报告和论文初稿的撰写与修改，无额外依赖。原记录中的 `Acyeee/gpt-writing` 地址返回 404。
 
 ## 恢复依赖和使用
 
@@ -32,12 +31,10 @@ source .venv/bin/activate
 
 ## 验证与功能边界
 
-- 全部 13 个 SKILL.md 的 YAML name/description 有效，名称与目录一致，无重复。
-- Codex 0.166.0-alpha.1 的真实 app-server `skills/list`（forceReload=true）
-  返回全部 13 个技能 enabled=true、errors=[]；记录见 `skills-discovery.json`。
-  验证使用临时 CODEX_HOME，未修改用户配置，也未启动模型任务。
-- 上游技能文件与固定来源逐字节一致；PPT Master attribution_guard 通过。
-- PPT Master 原生图表导入、检查和导出回归测试：11 项通过（在 scripts 目录运行）。
+- 全部 14 个 `SKILL.md` 的 YAML name/description 有效，名称与目录一致，无重复。
+- Codex 0.172.0-alpha.2 的 app-server `skills/list` 对全部 14 个项目技能返回 `enabled=true`，项目技能错误列表为空。记录见 [技能发现结果](skills-discovery.json)。本次复测使用独立配置，仅验证技能发现。
+- 新增的 `formal-doc-revision` 技能文件及许可证与固定上游版本逐字节一致。
+- 首次安装时，PPT Master 的 `attribution_guard` 和原生图表导入、检查、导出测试通过，其中回归测试共 11 项。
 - Python 依赖安装完成，pip check 通过；Draw.io crop_assist --help 正常运行。
 - Draw.io Desktop/CLI 当前未安装：XML 编写和检查可用，但 `export_drawio.py`
   导出 PNG 需要安装官方 Draw.io 并设置 DRAWIO_PATH，Linux 无桌面时通常还需 Xvfb。
@@ -46,5 +43,3 @@ source .venv/bin/activate
   本次没有新增密钥、调用付费 API 或验证远程生成服务。
 - 技能可识别不代表每个生成工作流都已端到端验证。未运行完整 PPT 生成、
   Draw.io 图像导出或文献研究任务。
-
-本次仅提交本地 Git 更改，不推送远程，不发布云环境。

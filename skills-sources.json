@@ -24,12 +24,14 @@
         "tech-paper-template",
         "vibe-research-workflow"
       ]
+    },
+    {
+      "repository": "https://github.com/Acyeee/gpt-writing-guide",
+      "commit": "d434ed5630cfa343deca114859ea10ee8f9988ab",
+      "skills": [
+        "formal-doc-revision"
+      ]
     }
   ],
-  "unavailable": [
-    {
-      "repository": "https://github.com/Acyeee/gpt-writing",
-      "reason": "Repository not found via platform Git authentication; not installed or substituted."
-    }
-  ]
+  "unavailable": []
 }

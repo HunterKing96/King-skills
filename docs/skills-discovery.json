@@ -1,6 +1,6 @@
 {
   "method": "Codex app-server skills/list (forceReload=true)",
-  "codex_version": "0.166.0-alpha.1",
+  "codex_version": "0.172.0-alpha.2",
   "skills": [
     {
       "name": "benchmark-paper-template",
@@ -21,6 +21,11 @@
       "name": "figure-designer",
       "enabled": true,
       "path": ".agents/skills/figure-designer/SKILL.md"
+    },
+    {
+      "name": "formal-doc-revision",
+      "enabled": true,
+      "path": ".agents/skills/formal-doc-revision/SKILL.md"
     },
     {
       "name": "idea-evaluator",
