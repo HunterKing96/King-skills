@@ -1,11 +1,56 @@
 {
   "method": "Codex app-server skills/list (forceReload=true)",
-  "codex_version": "0.166.0-alpha.1",
+  "codex_version": "0.172.0-alpha.2",
   "skills": [
+    {
+      "name": "academic-research-suite",
+      "enabled": true,
+      "path": ".agents/skills/academic-research-suite/SKILL.md"
+    },
+    {
+      "name": "agent-identifier",
+      "enabled": true,
+      "path": ".agents/skills/agent-identifier/SKILL.md"
+    },
+    {
+      "name": "architecture-design",
+      "enabled": true,
+      "path": ".agents/skills/architecture-design/SKILL.md"
+    },
     {
       "name": "benchmark-paper-template",
       "enabled": true,
       "path": ".agents/skills/benchmark-paper-template/SKILL.md"
+    },
+    {
+      "name": "bug-detective",
+      "enabled": true,
+      "path": ".agents/skills/bug-detective/SKILL.md"
+    },
+    {
+      "name": "citation-verification",
+      "enabled": true,
+      "path": ".agents/skills/citation-verification/SKILL.md"
+    },
+    {
+      "name": "code-review-excellence",
+      "enabled": true,
+      "path": ".agents/skills/code-review-excellence/SKILL.md"
+    },
+    {
+      "name": "codex-hook-emulation",
+      "enabled": true,
+      "path": ".agents/skills/codex-hook-emulation/SKILL.md"
+    },
+    {
+      "name": "daily-coding",
+      "enabled": true,
+      "path": ".agents/skills/daily-coding/SKILL.md"
+    },
+    {
+      "name": "daily-paper-generator",
+      "enabled": true,
+      "path": ".agents/skills/daily-paper-generator/SKILL.md"
     },
     {
       "name": "deep-research",
@@ -13,14 +58,59 @@
       "path": ".agents/skills/deep-research/SKILL.md"
     },
     {
+      "name": "defuddle",
+      "enabled": true,
+      "path": ".agents/skills/defuddle/SKILL.md"
+    },
+    {
+      "name": "doc-coauthoring",
+      "enabled": true,
+      "path": ".agents/skills/doc-coauthoring/SKILL.md"
+    },
+    {
       "name": "drawio-reconstruction",
       "enabled": true,
       "path": ".agents/skills/drawio-reconstruction/SKILL.md"
     },
     {
+      "name": "expression-skill",
+      "enabled": true,
+      "path": ".agents/skills/expression-skill/SKILL.md"
+    },
+    {
       "name": "figure-designer",
       "enabled": true,
       "path": ".agents/skills/figure-designer/SKILL.md"
+    },
+    {
+      "name": "formal-doc-revision",
+      "enabled": true,
+      "path": ".agents/skills/formal-doc-revision/SKILL.md"
+    },
+    {
+      "name": "frontend-design",
+      "enabled": true,
+      "path": ".agents/skills/frontend-design/SKILL.md"
+    },
+    {
+      "name": "git-commit",
+      "enabled": true,
+      "path": ".agents/skills/git-commit/SKILL.md"
+    },
+    {
+      "name": "git-push",
+      "enabled": true,
+      "path": ".agents/skills/git-push/SKILL.md"
+    },
+    {
+      "name": "git-workflow",
+      "enabled": true,
+      "path": ".agents/skills/git-workflow/SKILL.md"
+    },
+    {
+      "name": "granola-meeting-ingest",
+      "enabled": true,
+      "path": ".agents/skills/granola-meeting-ingest/SKILL.md"
     },
     {
       "name": "idea-evaluator",
@@ -33,14 +123,84 @@
       "path": ".agents/skills/intro-drafter/SKILL.md"
     },
     {
+      "name": "kaggle-learner",
+      "enabled": true,
+      "path": ".agents/skills/kaggle-learner/SKILL.md"
+    },
+    {
+      "name": "latex-conference-template-organizer",
+      "enabled": true,
+      "path": ".agents/skills/latex-conference-template-organizer/SKILL.md"
+    },
+    {
+      "name": "ml-paper-writing",
+      "enabled": true,
+      "path": ".agents/skills/ml-paper-writing/SKILL.md"
+    },
+    {
+      "name": "nature-data",
+      "enabled": true,
+      "path": ".agents/skills/nature-data/SKILL.md"
+    },
+    {
+      "name": "nature-polishing",
+      "enabled": true,
+      "path": ".agents/skills/nature-polishing/SKILL.md"
+    },
+    {
+      "name": "nature-response",
+      "enabled": true,
+      "path": ".agents/skills/nature-response/SKILL.md"
+    },
+    {
+      "name": "nature-writing",
+      "enabled": true,
+      "path": ".agents/skills/nature-writing/SKILL.md"
+    },
+    {
+      "name": "obsidian-kb-artifacts",
+      "enabled": true,
+      "path": ".agents/skills/obsidian-kb-artifacts/SKILL.md"
+    },
+    {
+      "name": "obsidian-literature-workflow",
+      "enabled": true,
+      "path": ".agents/skills/obsidian-literature-workflow/SKILL.md"
+    },
+    {
+      "name": "obsidian-project-kb-core",
+      "enabled": true,
+      "path": ".agents/skills/obsidian-project-kb-core/SKILL.md"
+    },
+    {
+      "name": "obsidian-source-ingestion",
+      "enabled": true,
+      "path": ".agents/skills/obsidian-source-ingestion/SKILL.md"
+    },
+    {
       "name": "paper-polish",
       "enabled": true,
       "path": ".agents/skills/paper-polish/SKILL.md"
     },
     {
+      "name": "paper-self-review",
+      "enabled": true,
+      "path": ".agents/skills/paper-self-review/SKILL.md"
+    },
+    {
       "name": "paper-writer",
       "enabled": true,
       "path": ".agents/skills/paper-writer/SKILL.md"
+    },
+    {
+      "name": "planning-with-files",
+      "enabled": true,
+      "path": ".agents/skills/planning-with-files/SKILL.md"
+    },
+    {
+      "name": "post-acceptance",
+      "enabled": true,
+      "path": ".agents/skills/post-acceptance/SKILL.md"
     },
     {
       "name": "ppt-master",
@@ -53,9 +213,54 @@
       "path": ".agents/skills/pre-submission-reviewer/SKILL.md"
     },
     {
+      "name": "publication-chart-skill",
+      "enabled": true,
+      "path": ".agents/skills/publication-chart-skill/SKILL.md"
+    },
+    {
       "name": "rebuttal-guidance",
       "enabled": true,
       "path": ".agents/skills/rebuttal-guidance/SKILL.md"
+    },
+    {
+      "name": "research-ideation",
+      "enabled": true,
+      "path": ".agents/skills/research-ideation/SKILL.md"
+    },
+    {
+      "name": "results-analysis",
+      "enabled": true,
+      "path": ".agents/skills/results-analysis/SKILL.md"
+    },
+    {
+      "name": "results-report",
+      "enabled": true,
+      "path": ".agents/skills/results-report/SKILL.md"
+    },
+    {
+      "name": "review-response",
+      "enabled": true,
+      "path": ".agents/skills/review-response/SKILL.md"
+    },
+    {
+      "name": "session-wrap-up",
+      "enabled": true,
+      "path": ".agents/skills/session-wrap-up/SKILL.md"
+    },
+    {
+      "name": "skill-development",
+      "enabled": true,
+      "path": ".agents/skills/skill-development/SKILL.md"
+    },
+    {
+      "name": "skill-improver",
+      "enabled": true,
+      "path": ".agents/skills/skill-improver/SKILL.md"
+    },
+    {
+      "name": "skill-quality-reviewer",
+      "enabled": true,
+      "path": ".agents/skills/skill-quality-reviewer/SKILL.md"
     },
     {
       "name": "tech-paper-template",
@@ -63,9 +268,44 @@
       "path": ".agents/skills/tech-paper-template/SKILL.md"
     },
     {
+      "name": "ui-ux-pro-max",
+      "enabled": true,
+      "path": ".agents/skills/ui-ux-pro-max/SKILL.md"
+    },
+    {
+      "name": "uv-package-manager",
+      "enabled": true,
+      "path": ".agents/skills/uv-package-manager/SKILL.md"
+    },
+    {
+      "name": "verification-loop",
+      "enabled": true,
+      "path": ".agents/skills/verification-loop/SKILL.md"
+    },
+    {
       "name": "vibe-research-workflow",
       "enabled": true,
       "path": ".agents/skills/vibe-research-workflow/SKILL.md"
+    },
+    {
+      "name": "web-design-reviewer",
+      "enabled": true,
+      "path": ".agents/skills/web-design-reviewer/SKILL.md"
+    },
+    {
+      "name": "webapp-testing",
+      "enabled": true,
+      "path": ".agents/skills/webapp-testing/SKILL.md"
+    },
+    {
+      "name": "writing-anti-ai",
+      "enabled": true,
+      "path": ".agents/skills/writing-anti-ai/SKILL.md"
+    },
+    {
+      "name": "zotero-obsidian-bridge",
+      "enabled": true,
+      "path": ".agents/skills/zotero-obsidian-bridge/SKILL.md"
     }
   ],
   "errors": []
